@@ -1,0 +1,7 @@
+{"commit_id": 152, "timestamp_utc": "2026-11-27T00:45:24.891201+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2026-48939", "wire": "epss-kev-delta-wire", "bit_hex": "5d585e72968b74b1066bce152728aa20"}
+{"commit_id": 153, "timestamp_utc": "2026-11-27T00:45:24.891201+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2026-56291", "wire": "epss-kev-delta-wire", "bit_hex": "2dd84e56de839e00066aa81537209822"}
+{"commit_id": 154, "timestamp_utc": "2026-11-27T00:45:24.891201+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2026-32202", "wire": "epss-kev-delta-wire", "bit_hex": "8883c9257fc02bac36ccba95e0b036f2"}
+{"commit_id": 155, "timestamp_utc": "2026-11-27T00:45:24.891201+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2026-42897", "wire": "epss-kev-delta-wire", "bit_hex": "749052b4dbea07b48e1c4d4c6b12b530"}
+{"commit_id": 156, "timestamp_utc": "2026-11-27T00:45:24.891201+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2026-45498", "wire": "epss-kev-delta-wire", "bit_hex": "25804e0dff870595964dbb9466906a72"}
+{"commit_id": 157, "timestamp_utc": "2026-11-27T00:45:24.891201+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2026-33825", "wire": "epss-kev-delta-wire", "bit_hex": "2ca04ea887a715948649fb1427907af2"}
+{"commit_id": 158, "timestamp_utc": "2026-11-27T00:45:24.891201+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2024-10441", "wire": "epss-kev-delta-wire", "bit_hex": "4501797da5f80a5907206d5662d8bb11"}
