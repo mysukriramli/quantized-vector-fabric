@@ -1,0 +1,3 @@
+{"commit_id": 170, "timestamp_utc": "2026-12-18T15:15:36.063756+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2022-0342", "wire": "epss-kev-delta-wire", "bit_hex": "c1c05dc93db8070927ca4fb446f05f34"}
+{"commit_id": 171, "timestamp_utc": "2026-12-18T15:15:36.063756+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2025-29927", "wire": "epss-kev-delta-wire", "bit_hex": "b185d81cad8e899eea03481a11742e61"}
+{"commit_id": 172, "timestamp_utc": "2026-12-18T15:15:36.063756+00:00", "operation": "INDEX_VECTOR", "doc_id": "kev_CVE-2025-4123", "wire": "epss-kev-delta-wire", "bit_hex": "3004dcfc13e94732c68cc854ca1c7d32"}
